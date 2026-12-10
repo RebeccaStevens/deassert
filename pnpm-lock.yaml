@@ -195,8 +195,8 @@ importers:
         specifier: 9.0.0
         version: 9.0.0(supports-color@8.1.1)
       '@rebeccastevens/eslint-config':
-        specifier: 3.9.7
-        version: 3.9.7(6c514f00400e3f592592644a1eaacf1b)
+        specifier: 4.0.3
+        version: 4.0.3(6c514f00400e3f592592644a1eaacf1b)
       '@stylistic/eslint-plugin':
         specifier: 6.0.1
         version: 6.0.1(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))
@@ -432,8 +432,8 @@ importers:
 
 packages:
 
-  '@antfu/install-pkg@1.1.0':
-    resolution: {integrity: sha512-MGQsmw10ZyI+EJo45CdSER4zEb+p31LpDAFp2Z3gkSd1yqVZGi0Ebx++YTEMonJy4oChEMLsxZ64j8FH6sSqtQ==}
+  '@antfu/install-pkg@2.1.0':
+    resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
 
   '@babel/helper-string-parser@7.29.17':
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
@@ -1232,13 +1232,14 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@rebeccastevens/eslint-config@3.9.7':
-    resolution: {integrity: sha512-+PzrXQAvqrHGXRXdxy5WEmg4SDACtbZzXLjkcNWc5wU5D7B4dZ/K5SXFKvr3iEPGVmtQnMTcxKniXgEANBY1rg==}
-    engines: {node: '>=20.0.0'}
+  '@rebeccastevens/eslint-config@4.0.3':
+    resolution: {integrity: sha512-D3fU4zPAXM9Cdg69HVJqQrzDcufEjPdxQ1l69uB0GSaAjgdZ5mSWtgNgmFn1VE3ENTlu25C7OuCC6Uh7RPRIQA==}
+    engines: {node: '>=24.0.0'}
     peerDependencies:
       '@eslint-community/eslint-plugin-eslint-comments': '*'
       '@eslint-react/eslint-plugin': '*'
       '@eslint/markdown': '*'
+      '@intlify/eslint-plugin-vue-i18n': '*'
       '@stylistic/eslint-plugin': '*'
       '@typescript-eslint/eslint-plugin': '*'
       '@typescript-eslint/parser': '*'
@@ -1252,6 +1253,8 @@ packages:
       eslint-import-resolver-typescript: '*'
       eslint-merge-processors: '*'
       eslint-plugin-better-tailwindcss: '*'
+      eslint-plugin-command: '*'
+      eslint-plugin-erasable-syntax-only: '*'
       eslint-plugin-format: '*'
       eslint-plugin-functional: '*'
       eslint-plugin-i18next: '*'
@@ -1262,14 +1265,18 @@ packages:
       eslint-plugin-n: '*'
       eslint-plugin-no-only-tests: '*'
       eslint-plugin-optimize-regex: '*'
+      eslint-plugin-perfectionist: '*'
+      eslint-plugin-pnpm: '*'
       eslint-plugin-prettier: '*'
       eslint-plugin-promise: '*'
       eslint-plugin-react-hooks: '*'
       eslint-plugin-react-refresh: '*'
       eslint-plugin-regexp: '*'
+      eslint-plugin-security: '*'
       eslint-plugin-sonarjs: '*'
       eslint-plugin-toml: '*'
       eslint-plugin-unicorn: '*'
+      eslint-plugin-unused-imports: '*'
       eslint-plugin-vue: '*'
       eslint-plugin-yml: '*'
       eslint-processor-vue-blocks: '*'
@@ -1285,6 +1292,8 @@ packages:
       '@eslint-react/eslint-plugin':
         optional: true
       '@eslint/markdown':
+        optional: true
+      '@intlify/eslint-plugin-vue-i18n':
         optional: true
       '@stylistic/eslint-plugin':
         optional: true
@@ -1310,6 +1319,10 @@ packages:
         optional: true
       eslint-plugin-better-tailwindcss:
         optional: true
+      eslint-plugin-command:
+        optional: true
+      eslint-plugin-erasable-syntax-only:
+        optional: true
       eslint-plugin-format:
         optional: true
       eslint-plugin-functional:
@@ -1330,6 +1343,10 @@ packages:
         optional: true
       eslint-plugin-optimize-regex:
         optional: true
+      eslint-plugin-perfectionist:
+        optional: true
+      eslint-plugin-pnpm:
+        optional: true
       eslint-plugin-prettier:
         optional: true
       eslint-plugin-promise:
@@ -1340,11 +1357,15 @@ packages:
         optional: true
       eslint-plugin-regexp:
         optional: true
+      eslint-plugin-security:
+        optional: true
       eslint-plugin-sonarjs:
         optional: true
       eslint-plugin-toml:
         optional: true
       eslint-plugin-unicorn:
+        optional: true
+      eslint-plugin-unused-imports:
         optional: true
       eslint-plugin-vue:
         optional: true
@@ -2745,6 +2766,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
@@ -4009,7 +4031,7 @@ packages:
 
 snapshots:
 
-  '@antfu/install-pkg@1.1.0':
+  '@antfu/install-pkg@2.1.0':
     dependencies:
       package-manager-detector: 1.10.0
       tinyexec: 1.4.0
@@ -4649,9 +4671,9 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@rebeccastevens/eslint-config@3.9.7(6c514f00400e3f592592644a1eaacf1b)':
+  '@rebeccastevens/eslint-config@4.0.3(6c514f00400e3f592592644a1eaacf1b)':
     dependencies:
-      '@antfu/install-pkg': 1.1.0
+      '@antfu/install-pkg': 2.1.0
       '@clack/prompts': 1.9.0
       eslint: 10.16.0(jiti@2.6.1)(supports-color@8.1.1)
       globals: 17.15.0
