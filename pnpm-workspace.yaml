@@ -1,2 +1,7 @@
 packages:
   - "packages/*"
+
+overrides:
+  # rollup-plugin-shebang-bin@0.1.0 declares rollup ^2-^4 but its hook API
+  # works with rollup 5 (verified by the CLI build).
+  "rollup-plugin-shebang-bin>rollup:peer": "^2 || ^3 || ^4 || ^5"

@@ -26,7 +26,6 @@ export default {
       file: pkg.bin,
       format: "esm",
       sourcemap: false,
-      importAttributesKey: "with",
     },
   ],
 
