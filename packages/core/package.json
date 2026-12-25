@@ -56,7 +56,7 @@
     "lint:yaml": "eslint \"**/*.y?(a)ml\"",
     "lint:yaml-fix": "eslint \"**/*.y?(a)ml\" --fix",
     "lint-fix": "eslint --fix && pnpm run lint:packages-fix",
-    "release": "pnpm dlx --package semantic-release --package semantic-release-monorepo --package @semantic-release/changelog --package @semantic-release/commit-analyzer --package @semantic-release/git --package @semantic-release/github --package @semantic-release/npm --package @semantic-release/release-notes-generator --package semantic-release-publint semantic-release",
+    "release": "pnpm dlx --package semantic-release --package semantic-release-monorepo --package @semantic-release/exec --package @semantic-release/changelog --package @semantic-release/commit-analyzer --package @semantic-release/git --package @semantic-release/github --package @semantic-release/npm --package @semantic-release/release-notes-generator --package semantic-release-publint semantic-release",
     "test": "pnpm run test:js",
     "test:js": "vitest --coverage",
     "test:js-run": "vitest run --coverage",
