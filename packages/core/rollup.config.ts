@@ -25,7 +25,6 @@ export default {
       file: pkg.exports.import,
       format: "esm",
       sourcemap: false,
-      importAttributesKey: "with",
     },
     {
       file: pkg.exports.require,
